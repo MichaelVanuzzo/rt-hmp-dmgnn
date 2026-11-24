@@ -53,4 +53,4 @@ If you use this real-time integration or the RT-HMP framework, please also cite:
 
 ## License
 
-MIT License — see [LICENSE](LICENSE) (original copyright by Maosen Li; RT-HMP real-time wrapper extensions by Michael Vanuzzo).
+MIT License (see [LICENSE](LICENSE); original copyright by Maosen Li; RT-HMP real-time wrapper extensions by Michael Vanuzzo).
